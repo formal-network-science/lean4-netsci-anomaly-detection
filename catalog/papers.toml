@@ -1,5 +1,5 @@
-# The papers of this hub, one [[paper]] per repository to be: the methods that find the vertices,
-# edges and subgraphs of a network that depart from the rest.
+# The papers of this hub, one [[paper]] per repository to be: the vertices, edges and
+# subgraphs of a network that depart from the rest, and the change points of an evolving network.
 #
 # The citations were checked against Crossref, DataCite, arXiv and the publishers' pages. Each
 # formalization records the exact citation of its paper in its Phase 0, and corrects the entry
@@ -33,4 +33,8 @@
 
 [[family]]
 id = 1
-title = "Anomaly detection"
+title = "Anomalous vertices, edges and subgraphs"
+
+[[family]]
+id = 2
+title = "Change points of evolving networks"
