@@ -83,9 +83,21 @@ status = "todo"
 note = "In the 5th IEEE International Conference on Data Mining (ICDM 2005), pp. 418-425."
 
 [[paper]]
-id = "arias-castro2008"
+id = "priebe2005"
 family = 1
 order = 4
+authors = "Priebe, Conroy, Marchette, Park"
+year = "2005"
+title = "Scan Statistics on Enron Graphs"
+url = "https://doi.org/10.1007/s10588-005-5378-z"
+kind = "method"
+root = "Priebe2005"
+status = "todo"
+
+[[paper]]
+id = "arias-castro2008"
+family = 1
+order = 5
 authors = "Arias-Castro, Candès, Helgason, Zeitouni"
 year = "2008"
 title = "Searching for a trail of evidence in a maze"
@@ -97,7 +109,7 @@ status = "todo"
 [[paper]]
 id = "addario-berry2010"
 family = 1
-order = 5
+order = 6
 authors = "Addario-Berry, Broutin, Devroye, Lugosi"
 year = "2010"
 title = "On combinatorial testing problems"
@@ -107,9 +119,24 @@ root = "AddarioBerry2010"
 status = "todo"
 
 [[paper]]
+id = "oddball"
+family = 1
+order = 7
+short = "OddBall"
+authors = "Akoglu, McGlohon, Faloutsos"
+year = "2010"
+title = "OddBall: Spotting Anomalies in Weighted Graphs"
+url = "https://doi.org/10.1007/978-3-642-13672-6_40"
+kind = "method"
+root = "OddBall"
+status = "todo"
+starred = true
+note = "In Advances in Knowledge Discovery and Data Mining (PAKDD 2010), Lecture Notes in Computer Science 6119, pp. 410-421."
+
+[[paper]]
 id = "arias-castro2011"
 family = 1
-order = 6
+order = 8
 authors = "Arias-Castro, Candès, Durand"
 year = "2011"
 title = "Detection of an anomalous cluster in a network"
@@ -122,7 +149,7 @@ starred = true
 [[paper]]
 id = "tong2011"
 family = 1
-order = 7
+order = 9
 authors = "Tong, Lin"
 year = "2011"
 title = "Non-Negative Residual Matrix Factorization with Application to Graph Anomaly Detection"
@@ -135,7 +162,7 @@ note = "In the 2011 SIAM International Conference on Data Mining (SDM 2011), pp.
 [[paper]]
 id = "sharpnack2013-lovasz"
 family = 1
-order = 8
+order = 10
 authors = "Sharpnack, Krishnamurthy, Singh"
 year = "2013"
 title = "Near-optimal Anomaly Detection in Graphs using Lovasz Extended Scan Statistic"
@@ -148,7 +175,7 @@ note = "In Advances in Neural Information Processing Systems 26 (NeurIPS 2013)."
 [[paper]]
 id = "sharpnack2013-spectral"
 family = 1
-order = 9
+order = 11
 authors = "Sharpnack, Singh, Rinaldo"
 year = "2013"
 title = "Changepoint Detection over Graphs with the Spectral Scan Statistic"
@@ -161,7 +188,7 @@ note = "In the 16th International Conference on Artificial Intelligence and Stat
 [[paper]]
 id = "qian2014"
 family = 1
-order = 10
+order = 12
 authors = "Qian, Saligrama"
 year = "2014"
 title = "Efficient Minimax Signal Detection on Graphs"
@@ -174,7 +201,7 @@ note = "In Advances in Neural Information Processing Systems 27 (NeurIPS 2014)."
 [[paper]]
 id = "wang2014-locality"
 family = 1
-order = 11
+order = 13
 authors = "Wang, Tang, Park, Priebe"
 year = "2014"
 title = "Locality Statistics for Anomaly Detection in Time Series of Graphs"
@@ -186,7 +213,7 @@ status = "todo"
 [[paper]]
 id = "akoglu2015"
 family = 1
-order = 12
+order = 14
 authors = "Akoglu, Tong, Koutra"
 year = "2015"
 title = "Graph based anomaly detection and description: a survey"
@@ -198,7 +225,7 @@ status = "todo"
 [[paper]]
 id = "miller2015"
 family = 1
-order = 13
+order = 15
 authors = "Miller, Beard, Wolfe, Bliss"
 year = "2015"
 title = "A Spectral Framework for Anomalous Subgraph Detection"
@@ -210,7 +237,7 @@ status = "todo"
 [[paper]]
 id = "hooi2016"
 family = 1
-order = 14
+order = 16
 authors = "Hooi, Song, Beutel, Shah, Shin, Faloutsos"
 year = "2016"
 title = "FRAUDAR: Bounding Graph Fraud in the Face of Camouflage"
@@ -223,7 +250,7 @@ note = "In the 22nd ACM SIGKDD International Conference on Knowledge Discovery a
 [[paper]]
 id = "sharpnack2016"
 family = 1
-order = 15
+order = 17
 authors = "Sharpnack, Rinaldo, Singh"
 year = "2016"
 title = "Detecting Anomalous Activity on Networks With the Graph Fourier Scan Statistic"
@@ -235,7 +262,7 @@ status = "todo"
 [[paper]]
 id = "eswaran2018"
 family = 1
-order = 16
+order = 18
 authors = "Eswaran, Faloutsos, Guha, Mishra"
 year = "2018"
 title = "SpotLight: Detecting Anomalies in Streaming Graphs"
@@ -246,9 +273,23 @@ status = "todo"
 note = "In the 24th ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (KDD 2018), pp. 1378-1386."
 
 [[paper]]
+id = "dominant"
+family = 1
+order = 19
+short = "DOMINANT"
+authors = "Ding, Li, Bhanushali, Liu"
+year = "2019"
+title = "Deep Anomaly Detection on Attributed Networks"
+url = "https://doi.org/10.1137/1.9781611975673.67"
+kind = "method"
+root = "Dominant"
+status = "todo"
+note = "In the 2019 SIAM International Conference on Data Mining (SDM 2019), pp. 594-602."
+
+[[paper]]
 id = "bhatia2020"
 family = 1
-order = 17
+order = 20
 authors = "Bhatia, Hooi, Yoon, Shin, Faloutsos"
 year = "2020"
 title = "MIDAS: Microcluster-Based Detector of Anomalies in Edge Streams"
@@ -260,7 +301,7 @@ status = "todo"
 [[paper]]
 id = "tang2022"
 family = 1
-order = 18
+order = 21
 authors = "Tang, Li, Gao, Li"
 year = "2022"
 title = "Rethinking Graph Neural Networks for Anomaly Detection"
@@ -275,9 +316,22 @@ note = "In the 39th International Conference on Machine Learning (ICML 2022), PM
 # ---------------------------------------------------------------------------------------------
 
 [[paper]]
-id = "bhattacharjee2020"
+id = "sun2007"
 family = 2
 order = 1
+authors = "Sun, Faloutsos, Papadimitriou, Yu"
+year = "2007"
+title = "GraphScope: parameter-free mining of large time-evolving graphs"
+url = "https://doi.org/10.1145/1281192.1281266"
+kind = "method"
+root = "Sun2007"
+status = "todo"
+note = "In the 13th ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (KDD 2007), pp. 687-696."
+
+[[paper]]
+id = "bhattacharjee2020"
+family = 2
+order = 2
 authors = "Bhattacharjee, Banerjee, Michailidis"
 year = "2020"
 title = "Change Point Estimation in a Dynamic Stochastic Block Model"
@@ -290,7 +344,7 @@ note = "Journal of Machine Learning Research 21 (2020), 1-59."
 [[paper]]
 id = "wang2021-changepoint"
 family = 2
-order = 2
+order = 3
 authors = "Wang, Yu, Rinaldo"
 year = "2021"
 title = "Optimal change point detection and localization in sparse dynamic networks"
@@ -302,7 +356,7 @@ status = "todo"
 [[paper]]
 id = "padilla2022"
 family = 2
-order = 3
+order = 4
 authors = "Madrid Padilla, Yu, Priebe"
 year = "2022"
 title = "Change point localization in dependent dynamic nonparametric random dot product graphs"
@@ -315,7 +369,7 @@ note = "Journal of Machine Learning Research 23 (2022), 1-59."
 [[paper]]
 id = "yu2024"
 family = 2
-order = 4
+order = 5
 authors = "Yu, Madrid Padilla, Wang, Rinaldo"
 year = "2024"
 title = "Network Online Change Point Localization"
@@ -327,7 +381,7 @@ status = "todo"
 [[paper]]
 id = "enikeeva2025"
 family = 2
-order = 5
+order = 6
 authors = "Enikeeva, Klopp"
 year = "2025"
 title = "Change-Point Detection in Dynamic Networks with Missing Links"

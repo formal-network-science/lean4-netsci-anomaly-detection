@@ -28,9 +28,9 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [1. Anomalous vertices, edges and subgraphs](#1-anomalous-vertices-edges-and-subgraphs) | 18 | 0 | 0 | 0 | 18 |
-| [2. Change points of evolving networks](#2-change-points-of-evolving-networks) | 5 | 0 | 0 | 0 | 5 |
-| **All** | **23** | **0** | **0** | **0** | **23** |
+| [1. Anomalous vertices, edges and subgraphs](#1-anomalous-vertices-edges-and-subgraphs) | 21 | 0 | 0 | 0 | 21 |
+| [2. Change points of evolving networks](#2-change-points-of-evolving-networks) | 6 | 0 | 0 | 0 | 6 |
+| **All** | **27** | **0** | **0** | **0** | **27** |
 
 <!-- END catalog:summary -->
 
@@ -50,8 +50,10 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Noble, Cook (2003), [Graph-based anomaly detection](https://doi.org/10.1145/956750.956831)
 - [ ] Chakrabarti (2004), [AutoPart: Parameter-Free Graph Partitioning and Outlier Detection](https://doi.org/10.1007/978-3-540-30116-5_13)
 - [ ] Sun, Qu, Chakrabarti, Faloutsos (2005), [Neighborhood Formation and Anomaly Detection in Bipartite Graphs](https://doi.org/10.1109/icdm.2005.103)
+- [ ] Priebe, Conroy, Marchette, Park (2005), [Scan Statistics on Enron Graphs](https://doi.org/10.1007/s10588-005-5378-z)
 - [ ] Arias-Castro, Candès, Helgason, Zeitouni (2008), [Searching for a trail of evidence in a maze](https://doi.org/10.1214/07-aos526)
 - [ ] Addario-Berry, Broutin, Devroye, Lugosi (2010), [On combinatorial testing problems](https://doi.org/10.1214/10-aos817)
+- [ ] ★ Akoglu, McGlohon, Faloutsos (2010), [OddBall: Spotting Anomalies in Weighted Graphs](https://doi.org/10.1007/978-3-642-13672-6_40)
 - [ ] ★ Arias-Castro, Candès, Durand (2011), [Detection of an anomalous cluster in a network](https://doi.org/10.1214/10-aos839)
 - [ ] Tong, Lin (2011), [Non-Negative Residual Matrix Factorization with Application to Graph Anomaly Detection](https://doi.org/10.1137/1.9781611972818.13)
 - [ ] Sharpnack, Krishnamurthy, Singh (2013), [Near-optimal Anomaly Detection in Graphs using Lovasz Extended Scan Statistic](https://papers.nips.cc/paper_files/paper/2013/hash/860320be12a1c050cd7731794e231bd3-Abstract.html)
@@ -63,11 +65,13 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Hooi, Song, Beutel, Shah, Shin, Faloutsos (2016), [FRAUDAR: Bounding Graph Fraud in the Face of Camouflage](https://doi.org/10.1145/2939672.2939747)
 - [ ] Sharpnack, Rinaldo, Singh (2016), [Detecting Anomalous Activity on Networks With the Graph Fourier Scan Statistic](https://doi.org/10.1109/tsp.2015.2481866)
 - [ ] Eswaran, Faloutsos, Guha, Mishra (2018), [SpotLight: Detecting Anomalies in Streaming Graphs](https://doi.org/10.1145/3219819.3220040)
+- [ ] Ding, Li, Bhanushali, Liu (2019), [Deep Anomaly Detection on Attributed Networks](https://doi.org/10.1137/1.9781611975673.67)
 - [ ] Bhatia, Hooi, Yoon, Shin, Faloutsos (2020), [MIDAS: Microcluster-Based Detector of Anomalies in Edge Streams](https://doi.org/10.1609/aaai.v34i04.5724)
 - [ ] Tang, Li, Gao, Li (2022), [Rethinking Graph Neural Networks for Anomaly Detection](https://proceedings.mlr.press/v162/tang22b.html)
 
 ### 2. Change points of evolving networks
 
+- [ ] Sun, Faloutsos, Papadimitriou, Yu (2007), [GraphScope: parameter-free mining of large time-evolving graphs](https://doi.org/10.1145/1281192.1281266)
 - [ ] Bhattacharjee, Banerjee, Michailidis (2020), [Change Point Estimation in a Dynamic Stochastic Block Model](https://www.jmlr.org/papers/v21/18-814.html)
 - [ ] Wang, Yu, Rinaldo (2021), [Optimal change point detection and localization in sparse dynamic networks](https://doi.org/10.1214/20-aos1953)
 - [ ] Madrid Padilla, Yu, Priebe (2022), [Change point localization in dependent dynamic nonparametric random dot product graphs](https://www.jmlr.org/papers/v23/20-643.html)
