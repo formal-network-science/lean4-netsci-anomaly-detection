@@ -38,3 +38,300 @@ title = "Anomalous vertices, edges and subgraphs"
 [[family]]
 id = 2
 title = "Change points of evolving networks"
+
+# ---------------------------------------------------------------------------------------------
+# 1. Anomalous vertices, edges and subgraphs
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "noble2003"
+family = 1
+order = 1
+authors = "Noble, Cook"
+year = "2003"
+title = "Graph-based anomaly detection"
+url = "https://doi.org/10.1145/956750.956831"
+kind = "method"
+root = "Noble2003"
+status = "todo"
+note = "In the 9th ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (KDD 2003), pp. 631-636."
+
+[[paper]]
+id = "chakrabarti2004"
+family = 1
+order = 2
+authors = "Chakrabarti"
+year = "2004"
+title = "AutoPart: Parameter-Free Graph Partitioning and Outlier Detection"
+url = "https://doi.org/10.1007/978-3-540-30116-5_13"
+kind = "method"
+root = "Chakrabarti2004"
+status = "todo"
+note = "In Knowledge Discovery in Databases (PKDD 2004), Lecture Notes in Computer Science 3202, pp. 112-124."
+
+[[paper]]
+id = "sun2005"
+family = 1
+order = 3
+authors = "Sun, Qu, Chakrabarti, Faloutsos"
+year = "2005"
+title = "Neighborhood Formation and Anomaly Detection in Bipartite Graphs"
+url = "https://doi.org/10.1109/icdm.2005.103"
+kind = "theory+algorithm"
+root = "Sun2005"
+status = "todo"
+note = "In the 5th IEEE International Conference on Data Mining (ICDM 2005), pp. 418-425."
+
+[[paper]]
+id = "arias-castro2008"
+family = 1
+order = 4
+authors = "Arias-Castro, Candès, Helgason, Zeitouni"
+year = "2008"
+title = "Searching for a trail of evidence in a maze"
+url = "https://doi.org/10.1214/07-aos526"
+kind = "theory"
+root = "AriasCastro2008"
+status = "todo"
+
+[[paper]]
+id = "addario-berry2010"
+family = 1
+order = 5
+authors = "Addario-Berry, Broutin, Devroye, Lugosi"
+year = "2010"
+title = "On combinatorial testing problems"
+url = "https://doi.org/10.1214/10-aos817"
+kind = "theory"
+root = "AddarioBerry2010"
+status = "todo"
+
+[[paper]]
+id = "arias-castro2011"
+family = 1
+order = 6
+authors = "Arias-Castro, Candès, Durand"
+year = "2011"
+title = "Detection of an anomalous cluster in a network"
+url = "https://doi.org/10.1214/10-aos839"
+kind = "theory"
+root = "AriasCastro2011"
+status = "todo"
+starred = true
+
+[[paper]]
+id = "tong2011"
+family = 1
+order = 7
+authors = "Tong, Lin"
+year = "2011"
+title = "Non-Negative Residual Matrix Factorization with Application to Graph Anomaly Detection"
+url = "https://doi.org/10.1137/1.9781611972818.13"
+kind = "theory+algorithm"
+root = "Tong2011"
+status = "todo"
+note = "In the 2011 SIAM International Conference on Data Mining (SDM 2011), pp. 143-153."
+
+[[paper]]
+id = "sharpnack2013-lovasz"
+family = 1
+order = 8
+authors = "Sharpnack, Krishnamurthy, Singh"
+year = "2013"
+title = "Near-optimal Anomaly Detection in Graphs using Lovasz Extended Scan Statistic"
+url = "https://papers.nips.cc/paper_files/paper/2013/hash/860320be12a1c050cd7731794e231bd3-Abstract.html"
+kind = "theory"
+root = "Sharpnack2013Lovasz"
+status = "todo"
+note = "In Advances in Neural Information Processing Systems 26 (NeurIPS 2013)."
+
+[[paper]]
+id = "sharpnack2013-spectral"
+family = 1
+order = 9
+authors = "Sharpnack, Singh, Rinaldo"
+year = "2013"
+title = "Changepoint Detection over Graphs with the Spectral Scan Statistic"
+url = "https://proceedings.mlr.press/v31/sharpnack13b.html"
+kind = "theory"
+root = "Sharpnack2013Spectral"
+status = "todo"
+note = "In the 16th International Conference on Artificial Intelligence and Statistics (AISTATS 2013), PMLR 31, pp. 545-553."
+
+[[paper]]
+id = "qian2014"
+family = 1
+order = 10
+authors = "Qian, Saligrama"
+year = "2014"
+title = "Efficient Minimax Signal Detection on Graphs"
+url = "https://papers.nips.cc/paper_files/paper/2014/hash/ea987c6d45415e2fcac36c76b1b61810-Abstract.html"
+kind = "theory"
+root = "Qian2014"
+status = "todo"
+note = "In Advances in Neural Information Processing Systems 27 (NeurIPS 2014)."
+
+[[paper]]
+id = "wang2014-locality"
+family = 1
+order = 11
+authors = "Wang, Tang, Park, Priebe"
+year = "2014"
+title = "Locality Statistics for Anomaly Detection in Time Series of Graphs"
+url = "https://doi.org/10.1109/tsp.2013.2294594"
+kind = "theory"
+root = "Wang2014Locality"
+status = "todo"
+
+[[paper]]
+id = "akoglu2015"
+family = 1
+order = 12
+authors = "Akoglu, Tong, Koutra"
+year = "2015"
+title = "Graph based anomaly detection and description: a survey"
+url = "https://doi.org/10.1007/s10618-014-0365-y"
+kind = "survey"
+root = "Akoglu2015"
+status = "todo"
+
+[[paper]]
+id = "miller2015"
+family = 1
+order = 13
+authors = "Miller, Beard, Wolfe, Bliss"
+year = "2015"
+title = "A Spectral Framework for Anomalous Subgraph Detection"
+url = "https://doi.org/10.1109/tsp.2015.2437841"
+kind = "theory"
+root = "Miller2015"
+status = "todo"
+
+[[paper]]
+id = "hooi2016"
+family = 1
+order = 14
+authors = "Hooi, Song, Beutel, Shah, Shin, Faloutsos"
+year = "2016"
+title = "FRAUDAR: Bounding Graph Fraud in the Face of Camouflage"
+url = "https://doi.org/10.1145/2939672.2939747"
+kind = "theory+algorithm"
+root = "Hooi2016"
+status = "todo"
+note = "In the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (KDD 2016), pp. 895-904."
+
+[[paper]]
+id = "sharpnack2016"
+family = 1
+order = 15
+authors = "Sharpnack, Rinaldo, Singh"
+year = "2016"
+title = "Detecting Anomalous Activity on Networks With the Graph Fourier Scan Statistic"
+url = "https://doi.org/10.1109/tsp.2015.2481866"
+kind = "theory"
+root = "Sharpnack2016"
+status = "todo"
+
+[[paper]]
+id = "eswaran2018"
+family = 1
+order = 16
+authors = "Eswaran, Faloutsos, Guha, Mishra"
+year = "2018"
+title = "SpotLight: Detecting Anomalies in Streaming Graphs"
+url = "https://doi.org/10.1145/3219819.3220040"
+kind = "theory+algorithm"
+root = "Eswaran2018"
+status = "todo"
+note = "In the 24th ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (KDD 2018), pp. 1378-1386."
+
+[[paper]]
+id = "bhatia2020"
+family = 1
+order = 17
+authors = "Bhatia, Hooi, Yoon, Shin, Faloutsos"
+year = "2020"
+title = "MIDAS: Microcluster-Based Detector of Anomalies in Edge Streams"
+url = "https://doi.org/10.1609/aaai.v34i04.5724"
+kind = "theory+algorithm"
+root = "Bhatia2020"
+status = "todo"
+
+[[paper]]
+id = "tang2022"
+family = 1
+order = 18
+authors = "Tang, Li, Gao, Li"
+year = "2022"
+title = "Rethinking Graph Neural Networks for Anomaly Detection"
+url = "https://proceedings.mlr.press/v162/tang22b.html"
+kind = "theory+method"
+root = "Tang2022"
+status = "todo"
+note = "In the 39th International Conference on Machine Learning (ICML 2022), PMLR 162, pp. 21076-21089."
+
+# ---------------------------------------------------------------------------------------------
+# 2. Change points of evolving networks
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "bhattacharjee2020"
+family = 2
+order = 1
+authors = "Bhattacharjee, Banerjee, Michailidis"
+year = "2020"
+title = "Change Point Estimation in a Dynamic Stochastic Block Model"
+url = "https://www.jmlr.org/papers/v21/18-814.html"
+kind = "theory"
+root = "Bhattacharjee2020"
+status = "todo"
+note = "Journal of Machine Learning Research 21 (2020), 1-59."
+
+[[paper]]
+id = "wang2021-changepoint"
+family = 2
+order = 2
+authors = "Wang, Yu, Rinaldo"
+year = "2021"
+title = "Optimal change point detection and localization in sparse dynamic networks"
+url = "https://doi.org/10.1214/20-aos1953"
+kind = "theory"
+root = "Wang2021Changepoint"
+status = "todo"
+
+[[paper]]
+id = "padilla2022"
+family = 2
+order = 3
+authors = "Madrid Padilla, Yu, Priebe"
+year = "2022"
+title = "Change point localization in dependent dynamic nonparametric random dot product graphs"
+url = "https://www.jmlr.org/papers/v23/20-643.html"
+kind = "theory"
+root = "Padilla2022"
+status = "todo"
+note = "Journal of Machine Learning Research 23 (2022), 1-59."
+
+[[paper]]
+id = "yu2024"
+family = 2
+order = 4
+authors = "Yu, Madrid Padilla, Wang, Rinaldo"
+year = "2024"
+title = "Network Online Change Point Localization"
+url = "https://doi.org/10.1137/22m1529816"
+kind = "theory"
+root = "Yu2024"
+status = "todo"
+
+[[paper]]
+id = "enikeeva2025"
+family = 2
+order = 5
+authors = "Enikeeva, Klopp"
+year = "2025"
+title = "Change-Point Detection in Dynamic Networks with Missing Links"
+url = "https://doi.org/10.1287/opre.2021.0413"
+kind = "theory"
+root = "Enikeeva2025"
+status = "todo"
