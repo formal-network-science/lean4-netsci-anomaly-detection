@@ -156,7 +156,8 @@ title = "Non-Negative Residual Matrix Factorization with Application to Graph An
 url = "https://doi.org/10.1137/1.9781611972818.13"
 kind = "theory+algorithm"
 root = "Tong2011"
-status = "todo"
+status = "formalized"
+commit = "d009d905af7cf220087ecec023f05ca30e2d5fab"
 note = "In the 2011 SIAM International Conference on Data Mining (SDM 2011), pp. 143-153."
 
 [[paper]]

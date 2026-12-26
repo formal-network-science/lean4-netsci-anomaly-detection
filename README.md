@@ -28,9 +28,9 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [1. Anomalous vertices, edges and subgraphs](#1-anomalous-vertices-edges-and-subgraphs) | 21 | 0 | 0 | 0 | 21 |
+| [1. Anomalous vertices, edges and subgraphs](#1-anomalous-vertices-edges-and-subgraphs) | 21 | 1 | 0 | 0 | 20 |
 | [2. Change points of evolving networks](#2-change-points-of-evolving-networks) | 6 | 0 | 0 | 0 | 6 |
-| **All** | **27** | **0** | **0** | **0** | **27** |
+| **All** | **27** | **1** | **0** | **0** | **26** |
 
 <!-- END catalog:summary -->
 
@@ -55,7 +55,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Addario-Berry, Broutin, Devroye, Lugosi (2010), [On combinatorial testing problems](https://doi.org/10.1214/10-aos817)
 - [ ] ★ Akoglu, McGlohon, Faloutsos (2010), [OddBall: Spotting Anomalies in Weighted Graphs](https://doi.org/10.1007/978-3-642-13672-6_40)
 - [ ] ★ Arias-Castro, Candès, Durand (2011), [Detection of an anomalous cluster in a network](https://doi.org/10.1214/10-aos839)
-- [ ] Tong, Lin (2011), [Non-Negative Residual Matrix Factorization with Application to Graph Anomaly Detection](https://doi.org/10.1137/1.9781611972818.13)
+- [x] Tong, Lin (2011), [Non-Negative Residual Matrix Factorization with Application to Graph Anomaly Detection](https://doi.org/10.1137/1.9781611972818.13): [lean4-tong2011](https://github.com/formal-network-science/lean4-tong2011)
 - [ ] Sharpnack, Krishnamurthy, Singh (2013), [Near-optimal Anomaly Detection in Graphs using Lovasz Extended Scan Statistic](https://papers.nips.cc/paper_files/paper/2013/hash/860320be12a1c050cd7731794e231bd3-Abstract.html)
 - [ ] Sharpnack, Singh, Rinaldo (2013), [Changepoint Detection over Graphs with the Spectral Scan Statistic](https://proceedings.mlr.press/v31/sharpnack13b.html)
 - [ ] Qian, Saligrama (2014), [Efficient Minimax Signal Detection on Graphs](https://papers.nips.cc/paper_files/paper/2014/hash/ea987c6d45415e2fcac36c76b1b61810-Abstract.html)
