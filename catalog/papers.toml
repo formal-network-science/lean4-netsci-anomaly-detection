@@ -157,7 +157,7 @@ url = "https://doi.org/10.1137/1.9781611972818.13"
 kind = "theory+algorithm"
 root = "Tong2011"
 status = "formalized"
-commit = "555ec76e76a2b20c33b16dcc4ae0d27886da6206"
+commit = "b67752546251bbe7e63ffd0b0eadabffd69cd9bd"
 note = "In the 2011 SIAM International Conference on Data Mining (SDM 2011), pp. 143-153."
 
 [[paper]]
